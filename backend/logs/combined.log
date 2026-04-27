@@ -1,0 +1,245 @@
+[2026-04-20 21:39:54] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-20 21:39:54] [32minfo[39m: 📡 Socket.io ready
+[2026-04-20 22:17:50] [31merror[39m: AI Service Error: OpenAI API key not configured
+Error: OpenAI API key not configured
+    at AIService.getClient (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\aiService.ts:37:15)
+    at AIService.generateResponse (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\aiService.ts:83:27)
+    at ChatService.sendMessage (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:53:40)
+    at ChatController.sendMessage (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:9:40)
+    at Layer.handle [as handle_request] (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\route.js:149:13)
+    at validateRequest (C:\Users\user\Downloads\suii\ai-support-system\backend\src\middleware\errorHandler.ts:29:3)
+    at Layer.handle [as handle_request] (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express-validator\lib\middlewares\check.js:16:13)
+[2026-04-20 22:17:51] [32minfo[39m: Auto-ticket created: TKT-00001 for user 69e64bb7ce6b1f72f4043365
+[2026-04-20 22:20:22] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:65:13)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-20 22:24:43] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:65:13)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-20 22:24:57] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:65:13)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-20 22:25:00] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:65:13)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-20 22:53:20] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:65:13)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 12:17:01] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-21 12:17:01] [32minfo[39m: 📡 Socket.io ready
+[2026-04-21 12:17:15] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-21 12:17:15] [32minfo[39m: 📡 Socket.io ready
+[2026-04-21 12:17:55] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-21 12:17:55] [32minfo[39m: 📡 Socket.io ready
+[2026-04-21 12:18:30] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-21 12:18:30] [32minfo[39m: 📡 Socket.io ready
+[2026-04-21 12:21:02] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 12:23:30] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 12:28:36] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-21 12:28:36] [32minfo[39m: 📡 Socket.io ready
+[2026-04-21 12:30:12] [31merror[39m: Error: getaddrinfo ENOTFOUND ac-vu4vwfy-shard-00-02.gpbzzvk.mongodb.net
+MongoServerSelectionError: getaddrinfo ENOTFOUND ac-vu4vwfy-shard-00-02.gpbzzvk.mongodb.net
+    at Topology.selectServer (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\sdam\topology.ts:635:30)
+    at tryOperation (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\operations\execute_operation.ts:266:16)
+    at executeOperation (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\operations\execute_operation.ts:119:12)
+    at FindCursor._initialize (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\find_cursor.ts:92:22)
+    at FindCursor.cursorInit (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\abstract_cursor.ts:949:21)
+    at FindCursor.fetchBatch (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\abstract_cursor.ts:987:7)
+    at FindCursor.next (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\abstract_cursor.ts:608:9)
+    at Collection.findOne (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\collection.ts:552:20)
+    at model.Query._findOne (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongoose\lib\query.js:2710:15)
+    at model.Query.exec (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongoose\lib\query.js:4627:63)
+[2026-04-21 12:30:24] [31merror[39m: Error: getaddrinfo ENOTFOUND ac-vu4vwfy-shard-00-02.gpbzzvk.mongodb.net
+MongoServerSelectionError: getaddrinfo ENOTFOUND ac-vu4vwfy-shard-00-02.gpbzzvk.mongodb.net
+    at Topology.selectServer (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\sdam\topology.ts:635:30)
+    at tryOperation (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\operations\execute_operation.ts:202:16)
+    at executeOperation (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\operations\execute_operation.ts:119:12)
+    at FindCursor._initialize (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\find_cursor.ts:92:22)
+    at FindCursor.cursorInit (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\abstract_cursor.ts:949:21)
+    at FindCursor.fetchBatch (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\abstract_cursor.ts:987:7)
+    at FindCursor.next (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\abstract_cursor.ts:608:9)
+    at Collection.findOne (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\collection.ts:552:20)
+    at model.Query._findOne (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongoose\lib\query.js:2710:15)
+    at model.Query.exec (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongoose\lib\query.js:4627:63)
+[2026-04-21 12:30:44] [31merror[39m: Error: getaddrinfo ENOTFOUND ac-vu4vwfy-shard-00-02.gpbzzvk.mongodb.net
+MongoServerSelectionError: getaddrinfo ENOTFOUND ac-vu4vwfy-shard-00-02.gpbzzvk.mongodb.net
+    at Topology.selectServer (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\sdam\topology.ts:635:30)
+    at tryOperation (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\operations\execute_operation.ts:202:16)
+    at executeOperation (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\operations\execute_operation.ts:119:12)
+    at FindCursor._initialize (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\find_cursor.ts:92:22)
+    at FindCursor.cursorInit (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\abstract_cursor.ts:949:21)
+    at FindCursor.fetchBatch (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\abstract_cursor.ts:987:7)
+    at FindCursor.next (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\cursor\abstract_cursor.ts:608:9)
+    at Collection.findOne (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongodb\src\collection.ts:552:20)
+    at model.Query._findOne (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongoose\lib\query.js:2710:15)
+    at model.Query.exec (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\mongoose\lib\query.js:4627:63)
+[2026-04-21 12:43:07] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 12:43:45] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 12:43:51] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 12:43:57] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 14:52:41] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 14:53:33] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-21 14:53:33] [32minfo[39m: 📡 Socket.io ready
+[2026-04-21 14:54:52] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 15:04:58] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 17:00:34] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 17:24:57] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-21 17:24:57] [32minfo[39m: 📡 Socket.io ready
+[2026-04-21 17:26:41] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 17:57:28] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:65:13)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 19:58:29] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-21 19:58:29] [32minfo[39m: 📡 Socket.io ready
+[2026-04-21 20:06:47] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-21 20:06:47] [32minfo[39m: 📡 Socket.io ready
+[2026-04-21 20:07:39] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 20:19:32] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 20:24:18] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 20:33:28] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:65:13)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 20:38:06] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-21 20:38:06] [32minfo[39m: 📡 Socket.io ready
+[2026-04-21 20:39:17] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 20:40:52] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-21 20:42:07] [31merror[39m: Error: Invalid email or password
+Error: Invalid email or password
+    at AuthService.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\authService.ts:74:13)
+    at AuthController.login (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\authController.ts:16:22)
+[2026-04-22 01:39:11] [31merror[39m: Error: Conversation not found
+Error: Conversation not found
+    at ChatService.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:108:22)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at ChatController.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:25:20)
+[2026-04-22 01:39:18] [31merror[39m: Error: Conversation not found
+Error: Conversation not found
+    at ChatService.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:108:22)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at ChatController.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:25:20)
+[2026-04-22 02:59:43] [31merror[39m: Error: Conversation not found
+Error: Conversation not found
+    at ChatService.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:108:22)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at ChatController.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:25:20)
+[2026-04-22 02:59:45] [31merror[39m: Error: Conversation not found
+Error: Conversation not found
+    at ChatService.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:108:22)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at ChatController.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:25:20)
+[2026-04-22 02:59:46] [31merror[39m: Error: Conversation not found
+Error: Conversation not found
+    at ChatService.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:108:22)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at ChatController.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:25:20)
+[2026-04-22 02:59:47] [31merror[39m: Error: Conversation not found
+Error: Conversation not found
+    at ChatService.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:108:22)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at ChatController.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:25:20)
+[2026-04-27 15:46:01] [32minfo[39m: 🚀 Server running on port 5000 [development]
+[2026-04-27 15:46:01] [32minfo[39m: 📡 Socket.io ready
+[2026-04-27 15:59:08] [31merror[39m: AI Service Error: OpenAI API key not configured
+Error: OpenAI API key not configured
+    at AIService.getClient (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\aiService.ts:37:15)
+    at AIService.generateResponse (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\aiService.ts:83:27)
+    at ChatService.sendMessage (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:53:40)
+    at ChatController.sendMessage (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:9:40)
+    at Layer.handle [as handle_request] (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\route.js:149:13)
+    at validateRequest (C:\Users\user\Downloads\suii\ai-support-system\backend\src\middleware\errorHandler.ts:29:3)
+    at Layer.handle [as handle_request] (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express-validator\lib\middlewares\check.js:16:13)
+[2026-04-27 15:59:08] [32minfo[39m: Auto-ticket created: TKT-00002 for user 69ef333145b86d0495a488eb
+[2026-04-27 15:59:42] [31merror[39m: AI Service Error: OpenAI API key not configured
+Error: OpenAI API key not configured
+    at AIService.getClient (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\aiService.ts:37:15)
+    at AIService.generateResponse (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\aiService.ts:83:27)
+    at ChatService.sendMessage (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at ChatController.sendMessage (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:9:22)
+[2026-04-27 15:59:42] [32minfo[39m: Auto-ticket created: TKT-00003 for user 69ef333145b86d0495a488eb
+[2026-04-27 17:17:42] [31merror[39m: AI Service Error: OpenAI API key not configured
+Error: OpenAI API key not configured
+    at AIService.getClient (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\aiService.ts:37:15)
+    at AIService.generateResponse (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\aiService.ts:83:27)
+    at ChatService.sendMessage (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:53:40)
+    at ChatController.sendMessage (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:9:40)
+    at Layer.handle [as handle_request] (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\route.js:149:13)
+    at validateRequest (C:\Users\user\Downloads\suii\ai-support-system\backend\src\middleware\errorHandler.ts:29:3)
+    at Layer.handle [as handle_request] (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\user\Downloads\suii\ai-support-system\backend\node_modules\express-validator\lib\middlewares\check.js:16:13)
+[2026-04-27 17:17:42] [32minfo[39m: Auto-ticket created: TKT-00004 for user 69ef333145b86d0495a488eb
+[2026-04-27 17:22:25] [31merror[39m: Error: Conversation not found
+Error: Conversation not found
+    at ChatService.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\services\chatService.ts:108:22)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at ChatController.getConversation (C:\Users\user\Downloads\suii\ai-support-system\backend\src\controllers\chatController.ts:25:20)
